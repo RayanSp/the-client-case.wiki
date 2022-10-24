@@ -29,11 +29,13 @@ Mijn chatbox begon er steeds beter uit te zien, toch besloot ik om de header iet
 Hier kan je wisselen van je openstaande chat en een nieuwe chat starten met een andere ouder. 
 
 Vrijwel alles was nu werkend, met uitzondering van de button om een chat te versturen. Dit was mijn laatste en moeilijkste obstakel. 
-(nog niet klaar hiermee) 
+Maar ik was vrijwel met alles klaar, dus dit moest mij ook lukken. Ik heb enorm veel video's gekeken en veel research gedaan om deze button werkend te maken en de chat te laten werken. Ik heb meerdere code's geprobeerd maar het mocht niet baten. Uiteindelijk ben ik met mijn eigen kennis maar wat gaan proberen na al de research die ik heb gedaan. Tot mijn verbazing werkte de chat toen volledig. Ik was toen een dag voordat de opdrachtgever ons werk kwam bekijken klaar. 
+
+Ik ben dus uiteindelijk best trots op mijn werk, natuurlijk zitten er overal nog verbeterpunten. Zoals in mijn code of de design van de chatbox. Maar dit zijn dingen waar ik in sprint-3 verder aan ga werken. 
 
 ## Intergreren 
 Voordat ik verder ging met de werking van de button / chat heb ik mijn project op github gezet met een live url. Ik heb toen wat mensen gevraagd om een issue in te schieten, dit hebben zij ook zeker gedaan. Ik heb deze issues verwerkt en vervolgens weer gesloten. Sommige van deze issues gingen over mijn code en andere waren suggesties voor mijn lay-out. 
 
 ## Testen
-Na het verwerken van de issues was mijn chatbox zo goed als af. 
-(nog niet klaar hiermee)
+Na het verwerken van de issues was mijn chatbox af. Ik heb mijn website toen getest, alles werkte naar behoren dus mijn doel is behaald. 
+
